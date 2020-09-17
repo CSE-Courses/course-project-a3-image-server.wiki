@@ -11,4 +11,4 @@ Mohit Gokul Murali
 "I'm a Junior and also have some experiences in working Python and Javascript."
 
 Joyce Sommer  
-"I'm comfortable with using Java and scala, also basic web app building (css, HTML, and js), I'm like 2.5 years into the cs degree, I'm able to learn python as well, I'm just not as fluent in it."
+"I'm comfortable with using Java and Scala, also basic web app building (CSS, HTML, and JavaScript). I'm about 2.5 years into the cs degree, so I'm not a proper junior nor a senior yet. I'm able to learn python as well, I'm just not fluent in it and would need to refresh myself."
