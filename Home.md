@@ -5,7 +5,7 @@ User stories and acceptance tests:
 [https://github.com/UB-CSE/course-project-a3-image-server/wiki/User-Stories-and-Acceptance-Tests](https://github.com/UB-CSE/course-project-a3-image-server/wiki/User-Stories-and-Acceptance-Tests)
 
 CSE 442 Team members:  
-[link]
+[https://github.com/UB-CSE/course-project-a3-image-server/wiki/CSE-442-Team-Members](https://github.com/UB-CSE/course-project-a3-image-server/wiki/CSE-442-Team-Members)
 
 Initial project information draft:  
 [link]
