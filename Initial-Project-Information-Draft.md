@@ -10,7 +10,7 @@ Martin Donovan
 
 **Teammate 1 - UB Email Address**
 
-[mddonova@buffalo.edu](mailto:mddonova@buffalo.edu)
+mddonova
 
 **Teammate 2 - Name**
 
@@ -18,7 +18,7 @@ Nick Anzalone
 
 **Teammate 2 - UB Email Address**
 
-[nganzalo@buffalo.edu](mailto:nganzalo@buffalo.edu)
+nganzalo
 
 **Teammate 3 - Name**
 
@@ -26,7 +26,7 @@ Sean Jones
 
 **Teammate 3 - UB Email Address**
 
-[seanjone@buffalo.edu](mailto:seanjone@buffalo.edu)
+seanjone
 
 **Teammate 4 - Name**
 
@@ -34,7 +34,7 @@ Mohit Gokul Murali
 
 **Teammate 4 - UB Email Address**
 
-[mohitgok@buffalo.edu](mailto:mohitgok@buffalo.edu)
+mohitgok
 
 **Teammate 5 - Name**
 
@@ -42,7 +42,7 @@ Joyce Sommer
 
 **Teammate 5 - UB Email Address**
 
-[joycesom@buffalo.edu](mailto:joycesom@buffalo.edu)
+joycesom
 
 **Teammate 6 - Name [If needed]**
 
@@ -80,7 +80,7 @@ When there’s only 2 people disagreeing: photo contest - use a random word gene
 
 Random adjective generator: [https://randomwordgenerator.com/adjective.php](https://randomwordgenerator.com/adjective.php)
 
-Group account: imgsrvr2020@gmail.com
+Group account: imgsrvr2020
 
 **Describe the typical user(s) of your project once the project is completed**
 
