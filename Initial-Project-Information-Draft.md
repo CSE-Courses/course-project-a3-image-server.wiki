@@ -82,8 +82,6 @@ Random adjective generator: [https://randomwordgenerator.com/adjective.php](http
 
 Group account: imgsrvr2020@gmail.com
 
-Password: C$e442FA
-
 **Describe the typical user(s) of your project once the project is completed**
 
 Our application is catered towards machine learning developers, photographers, and anybody who is curious about photos.
